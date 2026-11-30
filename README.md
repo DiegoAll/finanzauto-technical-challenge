@@ -4,9 +4,9 @@ Plataforma de rastreo GPS [Traccar](https://www.traccar.org/) con PostgreSQL, de
 
 ## Video
 
-[![Video de la solución](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://youtu.be/VIDEO_ID)
+<a href="https://youtu.be/VIDEO_ID"><img src="https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg" width="720" alt="Video de la solución"></a>
 
-Traccar en Prod, promoción de Dev a UAT y a Prod con aprobación, alerta disparada, rollback y restauración, en menos de 10 minutos.
+CI/CD con promoción de Dev a UAT y a Prod con aprobación, rollback, backup y restauración, alerta disparada y simulador GPS, en menos de 10 minutos.
 
 ## Resultados
 
@@ -78,8 +78,8 @@ flowchart TB
 | Diferencia | Dev y UAT | Prod |
 |---|---|---|
 | Tarea ECS | Mínima | 1 vCPU y 2 GB |
-| Base de datos | `db.t3.micro`, desechable | `db.t3.small`, 7 días de backups automáticos, protección contra borrado y snapshot final |
-| Logs | 1 día (Dev) y 7 días (UAT) | 30 días |
+| Base de datos | Pequeña y desechable | `db.t3.small`, 7 días de backups automáticos, protección contra borrado y snapshot final |
+| Logs | Retención corta | 30 días |
 | Backups a S3 | No | Diarios, con retención de 30 días |
 
 El detalle de cada decisión está en [decisiones de diseño](docs/decisiones-diseno.md), y las diferencias con AWS real en [hallazgos de Floci](docs/hallazgos-floci.md).
@@ -208,7 +208,9 @@ Detalle en [hallazgos de seguridad](docs/hallazgos-seguridad.md) y en la [compar
 </details>
 
 <details>
-<summary><b>Pendientes y riesgos en AWS real</b></summary>
+<summary><b>Del laboratorio a AWS real</b></summary>
+
+Qué se hizo en el laboratorio emulado y qué cambiaría al llevarlo a una cuenta real de AWS.
 
 | Tema | En este reto | En AWS real |
 |---|---|---|
