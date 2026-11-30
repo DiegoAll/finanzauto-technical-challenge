@@ -4,7 +4,7 @@ Plataforma de rastreo GPS [Traccar](https://www.traccar.org/) con PostgreSQL, de
 
 ## Video
 
-<a href="https://youtu.be/VIDEO_ID_REAL"><img src="https://img.youtube.com/vi/VIDEO_ID_REAL/maxresdefault.jpg" width="720" alt="Video de la solución"></a>
+<a href="https://youtu.be/llZ9B3wrjmU"><img src="https://img.youtube.com/vi/llZ9B3wrjmU/maxresdefault.jpg" width="720" alt="Video de la solución"></a>
 
 CI/CD con promoción de Dev a UAT y a Prod con aprobación, rollback, backup y restauración, alerta disparada y simulador GPS, en menos de 10 minutos.
 
@@ -291,16 +291,16 @@ Qué se hizo en el laboratorio emulado y qué cambiaría al llevarlo a una cuent
 [inf]: docs/informe.md
 [ia]: docs/bitacora-ia.md
 
-[v-o1]: https://youtu.be/VIDEO_ID_REAL_REAL?t=0
-[v-o2]: https://youtu.be/VIDEO_ID_REAL_REAL?t=0
-[v-o3]: https://youtu.be/VIDEO_ID_REAL_REAL?t=0
-[v-o4]: https://youtu.be/VIDEO_ID_REAL_REAL?t=0
-[v-o5]: https://youtu.be/VIDEO_ID_REAL_REAL?t=0
-[v-o6]: https://youtu.be/VIDEO_ID_REAL_REAL?t=0
-[v-o7]: https://youtu.be/VIDEO_ID_REAL_REAL?t=0
-[v-o8]: https://youtu.be/VIDEO_ID_REAL_REAL?t=0
-[v-o9]: https://youtu.be/VIDEO_ID_REAL_REAL?t=0
-[v-b1]: https://youtu.be/VIDEO_ID_REAL_REAL?t=0
-[v-b2]: https://youtu.be/VIDEO_ID_REAL_REAL?t=0
-[v-b3]: https://youtu.be/VIDEO_ID_REAL_REAL?t=0
+[v-o1]: https://youtu.be/llZ9B3wrjmU?t=415
+[v-o2]: https://youtu.be/llZ9B3wrjmU?t=52
+[v-o3]: https://youtu.be/llZ9B3wrjmU?t=10
+[v-o4]: https://youtu.be/llZ9B3wrjmU?t=52
+[v-o5]: https://youtu.be/llZ9B3wrjmU?t=10
+[v-o6]: https://youtu.be/llZ9B3wrjmU?t=270
+[v-o7]: https://youtu.be/llZ9B3wrjmU?t=205
+[v-o8]: https://youtu.be/llZ9B3wrjmU?t=475
+[v-o9]: https://youtu.be/llZ9B3wrjmU?t=515
+[v-b1]: https://youtu.be/llZ9B3wrjmU?t=415
+[v-b2]: https://youtu.be/llZ9B3wrjmU?t=52
+[v-b3]: https://youtu.be/llZ9B3wrjmU?t=515
 
