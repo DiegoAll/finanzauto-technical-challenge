@@ -78,8 +78,8 @@ flowchart TB
 | Diferencia | Dev y UAT | Prod |
 |---|---|---|
 | Tarea ECS | Mínima | 1 vCPU y 2 GB |
-| Base de datos | Pequeña y desechable | `db.t3.small`, 7 días de backups automáticos, protección contra borrado y snapshot final |
-| Logs | Retención corta | 30 días |
+| Base de datos | `db.t3.micro`, sin protección contra borrado ni snapshot final | `db.t3.small`, 7 días de backups automáticos, protección contra borrado y snapshot final |
+| Logs | 1 día (Dev) y 7 días (UAT) | 30 días |
 | Backups a S3 | No | Diarios, con retención de 30 días |
 
 El detalle de cada decisión está en [decisiones de diseño](docs/decisiones-diseno.md), y las diferencias con AWS real en [hallazgos de Floci](docs/hallazgos-floci.md).

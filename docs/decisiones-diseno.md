@@ -93,7 +93,7 @@ Registro de las decisiones técnicas del reto. En cada una se indica qué se dec
 **Por qué.** La base solo es alcanzable desde Traccar.
 
 ### DD-17 · Dimensionamiento y protección por ambiente
-**Decisión.** Prod tiene más CPU y memoria, `deletion_protection`, snapshot final, 7 días de backups automáticos, 30 días de logs y bucket de backups. Dev y UAT son mínimos y desechables.
+**Decisión.** Prod tiene más CPU y memoria, `deletion_protection`, snapshot final, 7 días de backups automáticos, 30 días de logs y bucket de backups. Dev y UAT usan recursos mínimos, sin protección contra borrado.
 **Por qué.** Proteger lo que usan los clientes sin pagar esa protección en ambientes de prueba.
 
 ### DD-18 · Puertos distintos por ambiente
