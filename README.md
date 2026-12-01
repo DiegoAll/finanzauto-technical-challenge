@@ -4,7 +4,7 @@ Plataforma de rastreo GPS [Traccar](https://www.traccar.org/) con PostgreSQL, de
 
 ## Video
 
-<a href="https://youtu.be/llZ9B3wrjmU"><img src="https://img.youtube.com/vi/llZ9B3wrjmU/maxresdefault.jpg" width="720" alt="Video de la solución"></a>
+<a href="https://youtu.be/llZ9B3wrjmU"><img src="https://img.youtube.com/vi/llZ9B3wrjmU/hqdefault.jpg" width="720" alt="Video de la solución"></a>
 
 CI/CD con promoción de Dev a UAT y a Prod con aprobación, rollback, backup y restauración, alerta disparada y simulador GPS, en menos de 10 minutos.
 
