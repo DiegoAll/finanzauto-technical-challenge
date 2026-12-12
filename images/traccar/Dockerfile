@@ -1,4 +1,4 @@
-FROM traccar/traccar:6.17.0-alpine@sha256:b32d9346adf46df7c33c58577e17ad60f6feadd1f3cd87c876041f6c79317ef1
+FROM traccar/traccar:6.18.1-alpine@sha256:8fb8b477131f9f46987c53e10cc67be98e9d9757acb11402421feaeb39be8b34
 LABEL org.opencontainers.image.title="finanzauto-traccar" \
       org.opencontainers.image.source="https://github.com/DiegoAll/finanzauto-technical-challenge"
 
